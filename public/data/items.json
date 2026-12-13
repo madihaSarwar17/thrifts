@@ -1,0 +1,92 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Green Varsity Jacket Street Set",
+      "group": "street",
+      "size": "M",
+      "condition": "Good",
+      "stock": 1,
+      "price": 4800,
+      "about": "A green varsity jacket with bone-patch sleeves, a black turtleneck crop top, wide light-wash jeans and a small black bag.",
+      "photo": "images/thriftts-1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Black Crop Top and Plaid Pleated Skirt Set",
+      "group": "skirts",
+      "size": "S",
+      "condition": "Like new",
+      "stock": 2,
+      "price": 2600,
+      "about": "A black crop top with a grey plaid pleated skirt, a belt with a chain and a leg strap.",
+      "photo": "images/thriftts-2.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Black Wool Jacket with Grey Shorts Set",
+      "group": "outerwear",
+      "size": "M",
+      "condition": "Good",
+      "stock": 1,
+      "price": 5400,
+      "about": "A black buttoned jacket with wide sleeves, pleated grey shorts and chunky grey leg warmers.",
+      "photo": "images/thriftts-3.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Star Patch Baggy Jeans and Striped Layer Tee",
+      "group": "street",
+      "size": "L",
+      "condition": "Good",
+      "stock": 2,
+      "price": 3900,
+      "about": "Washed black baggy jeans with star patches, a black tee over a striped long-sleeve top and a chain belt.",
+      "photo": "images/thriftts-4.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Washed Grey Graphic Tee",
+      "group": "tops",
+      "size": "XL",
+      "condition": "Vintage",
+      "stock": 3,
+      "price": 1200,
+      "about": "A soft, faded grey oversized tee with a colourful claw print on the front.",
+      "photo": "images/thriftts-5.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Butterfly Tee and Ruffle Mini Skirt Set",
+      "group": "skirts",
+      "size": "S",
+      "condition": "Like new",
+      "stock": 1,
+      "price": 3200,
+      "about": "An off-shoulder white butterfly print tee with a layered grey ruffle mini skirt and a star belt.",
+      "photo": "images/thriftts-6.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Green Knit Vest, White Shirt and Mini Skirt",
+      "group": "skirts",
+      "size": "S",
+      "condition": "Good",
+      "stock": 1,
+      "price": 2900,
+      "about": "A green ribbed knit vest over a white shirt with a grey pleated mini skirt. A neat school-style look.",
+      "photo": "images/thriftts-7.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Brown Layered Outfit Pack",
+      "group": "cozy",
+      "size": "M",
+      "condition": "Good",
+      "stock": 2,
+      "price": 4200,
+      "about": "Four cosy brown layered looks: cardigan and skirt, short-sleeve set, overall shorts and a hoodie with a small bag.",
+      "photo": "images/thriftts-8.jpg"
+    }
+  ]
+}
